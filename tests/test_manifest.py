@@ -437,7 +437,6 @@ class LoadTest(ManifestTestCase):
                 _ = path.write_bytes(data)
                 self.assert_fails("not valid UTF-8 JSON", lambda: load(str(path)))
 
-    @unittest.expectedFailure
     def test_nesting_too_deep(self) -> None:
         # CPython 3.11 to 3.13 raise RecursionError, not ValueError, on
         # JSON nested about 10,000 levels deep; 3.14 parses it.
@@ -446,6 +445,12 @@ class LoadTest(ManifestTestCase):
         too_deep = RecursionError("maximum recursion depth exceeded")
         with mock.patch("json.loads", side_effect=too_deep):
             self.assert_fails("not valid UTF-8 JSON", lambda: load(str(path)))
+
+    def test_deep_nesting_refused(self) -> None:
+        # The input fuzzing found: CPython 3.13 recurses on it.
+        path = self.base / "manifest.json"
+        _ = path.write_bytes(b"[" * 20_000 + b"]" * 20_000)
+        self.assert_fails("manifest", lambda: load(str(path)))
 
 
 class VerifyTest(ManifestTestCase):
