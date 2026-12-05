@@ -327,7 +327,11 @@ def write(manifest: Manifest, path: str) -> str:
 
 
 def load(path: str) -> Manifest:
-    """Parse and validate the manifest at path."""
+    """Parse and validate the manifest at path.
+
+    CPython before 3.14 raises RecursionError, not ValueError, on JSON
+    nested too deeply to parse; that is refused like any other error.
+    """
     fd, _ = open_regular(path, follow=True)
     data = b"".join(read_chunks(fd, path))
     try:
@@ -336,7 +340,7 @@ def load(path: str) -> Manifest:
             object_pairs_hook=no_duplicates,
             parse_constant=refuse_constant,
         )
-    except (UnicodeDecodeError, ValueError) as error:
+    except (UnicodeDecodeError, ValueError, RecursionError) as error:
         fail(f"{path}: not valid UTF-8 JSON: {error}")
     return validate(parsed)
 

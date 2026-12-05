@@ -568,3 +568,25 @@ back, by name and by ID, where a download meets the artefact
 service's listing lag and the [download retry](#unpack) covers it.
 Another unpacks an artefact nothing uploaded, and checks that the
 action fails after the last attempt and creates no `destination`.
+
+### Fuzzing
+
+Three [Atheris](https://github.com/google/atheris) harnesses under
+`fuzz/` feed `unpack` the untrusted input it parses:
+`fuzz_manifest.py` drives manifest loading, `fuzz_tar.py` the tar
+member checks (`read_members` and `scan_members`), and
+`fuzz_names.py` the keys that decide which names an overlay treats
+as one. Each checks its input against an independent reading of the
+documented rules, named in the harness's docstring.
+`tests/test_fuzz.py` replays every seed through those checks without
+Atheris. Atheris is not a dependency; to fuzz by hand on Linux, from
+the repository root:
+
+```bash
+python3 -m pip install atheris
+python3 fuzz/fuzz_manifest.py -max_total_time=60
+```
+
+Run without a file argument, a harness fuzzes from its built-in
+seeds; given files, such as a crash input libFuzzer saved, it runs
+each once and exits.
