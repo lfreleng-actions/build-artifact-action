@@ -44,7 +44,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       # Harden the runner with the just-loaded allow-list.
       - name: 'Harden runner (block)'
@@ -163,7 +163,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -219,7 +219,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -274,7 +274,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -442,7 +442,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -624,7 +624,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -705,7 +705,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -768,7 +768,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
@@ -823,7 +823,7 @@ jobs:
       # yamllint disable-line rule:line-length
       - uses: lfreleng-actions/harden-runner-block-action@65ff87957e1cac2de3203a85dbb07c31810321cb  # v0.16.4
         with:
-          config: '@56d70f0eae78f334a598d1ffe071d4b821517b22'  # v0.17.1
+          config: '@92d676d006ece545f46a3ce022d13c5da01e36a7'  # v0.23.3
 
       - name: 'Harden runner (block)'
         # yamllint disable-line rule:line-length
